@@ -1,6 +1,10 @@
 # KAEL_WSDM23
 Active Ensemble Learning for Knowledge Graph Error Detection, WSDM2023, Singapore
 
+**PolyU X AI Lab project edition (Python 3.14)** · [Source and setup](./project-edition/) · [Download KAEL.zip](https://github.com/DEEP-PolyU/KAEL_WSDM23/releases/download/project-v1/KAEL.zip) · [Data guide](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-datasets.html#kael) · [Project tutorial](https://www4.comp.polyu.edu.hk/~xiaohuang/knowledge-graph-learning.html#method-kael)
+
+The original implementation remains at the repository root. The separately maintained project edition includes an offline example. Its README describes differences from the original paper.
+
 ## Framework
 We propose a new framwork to effectively combine a set of off-the-shelf KG error detection algorithms with minimum human annotations.<br>
 It adaptively updates the ensemble learning policy in each iteration based on active queries as:<br>
